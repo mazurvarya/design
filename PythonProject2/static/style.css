@@ -1,0 +1,27 @@
+body {
+    background: #2E8B57;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #98FB98;
+}
+
+header {
+   padding: 20px;
+   color: #90EE90;
+   text-align: center;
+}
+
+nav a {
+    color: #98FB98;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Введение в дизайн</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1></h1>
+        <nav>
+            <a href="/">Главная</a>
+            <a href="/about">Кто такой дизайнер</a>
+            <a href="/tech">Технологии</a>
+            <a href="/how">Как работает сайт</a>
+        </nav>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <p>Учебный проект на Flask</p>
+    </footer>
+</body>
+</html>
